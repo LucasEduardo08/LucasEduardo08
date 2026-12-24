@@ -1,8 +1,8 @@
 # Olá! ✌️ Sou Lucas Teles
 
-💻 Estudante de Engenharia de Computação na  <a href="https://www.uea.edu.br">Universidade do Estado do Amazonas</a>, com foco em **QA, desenvolvimento de software e MLOps**.
+💻 Graduado em Engenharia de Computação na  <a href="https://www.uea.edu.br">Universidade do Estado do Amazonas</a>, com foco em **QA, desenvolvimento de software e MLOps**.
 
-🚀 Atualmente atuo como **estagiário em automação de testes no <a href="https://indt.org.br/o-instituto/">INDT</a>**, fazendo implementações e correções de testes em aparelhos mobiles da Motorola e realização de execuções para validação do produto.
+🚀 Atuei como **estagiário em automação de testes no <a href="https://indt.org.br/o-instituto/">INDT</a>**, fazendo implementações e correções de testes em aparelhos mobiles da Motorola e realização de execuções para validação do produto.
 
 🧠 Desenvolvo pesquisas e projetos em **NLP, LLMs, séries temporais e análise de sentimentos financeiro**, conectando engenharia de software com aplicações de IA.
 
